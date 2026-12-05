@@ -14,7 +14,7 @@
     <link rel="icon" href="assets/images/logos/cropped-favicon-96x96-1-192x192.png" sizes="192x192">
     <link rel="apple-touch-icon" href="assets/images/logos/cropped-favicon-96x96-1-180x180.png">
 </head>
-<body>
+<body data-i18n-page="index">
 
     <!-- Header / Navigation -->
     <header class="header">
@@ -22,20 +22,25 @@
             <a href="index.html" class="logo">
                 <img src="assets/images/logos/togetherBoyut2.svg" alt="Kartezya Logo">
             </a>
-            <nav>
-                <ul class="nav-links">
-
-                    <li><a href="about.html">About Us</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="index.html#projects">Projects</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
-            </nav>
-            <button class="mobile-menu-toggle" aria-label="Open Menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+            <div class="header-right">
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+                        <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+                        <li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li>
+                        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="lang-switcher" role="group" aria-label="Language selection" data-i18n-aria="nav.langSwitcher">
+                    <button type="button" class="lang-btn" data-lang="tr" aria-pressed="false">TR</button>
+                    <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Open Menu" data-i18n-aria="nav.openMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
         </div>
     </header>
 
@@ -46,16 +51,15 @@
             <a href="index.html" class="logo">
                 <img src="assets/images/logos/togetherBoyut2.svg" alt="Kartezya Logo">
             </a>
-            <button class="mobile-nav-close" aria-label="Close Menu">
+            <button class="mobile-nav-close" aria-label="Close Menu" data-i18n-aria="nav.closeMenu">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
             </button>
         </div>
         <ul class="mobile-nav-links">
-
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="index.html#projects">Projects</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+            <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+            <li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
         </ul>
     </div>
 
@@ -67,12 +71,12 @@
                 <div class="slide-bg" style="background-image: url('assets/images/sliders/slider01.jpg');"></div>
                 <div class="container">
                     <div class="slide-content">
-                        <span class="slide-subtitle">Empower your business</span>
-                        <h1 class="slide-title">Technology Products and Solutions</h1>
-                        <p class="slide-desc">Driving operational and business excellence with intelligent technology</p>
+                        <span class="slide-subtitle" data-i18n="home.hero.subtitle">Empower your business</span>
+                        <h1 class="slide-title" data-i18n="home.hero.slide1.title">Technology Products and Solutions</h1>
+                        <p class="slide-desc" data-i18n="home.hero.slide1.desc">Driving operational and business excellence with intelligent technology</p>
                         <div class="slide-buttons">
-                            <a href="contact.html" class="btn btn-primary">Get in touch</a>
-                            <a href="services.html" class="btn btn-outline">Our Services</a>
+                            <a href="contact.html" class="btn btn-primary" data-i18n="common.getInTouch">Get in touch</a>
+                            <a href="services.html" class="btn btn-outline" data-i18n="common.ourServices">Our Services</a>
                         </div>
                     </div>
                 </div>
@@ -83,12 +87,12 @@
                 <div class="slide-bg" style="background-image: url('assets/images/sliders/slider02.jpg');"></div>
                 <div class="container">
                     <div class="slide-content">
-                        <span class="slide-subtitle">Empower your business</span>
-                        <h1 class="slide-title">Excellent IT services for your success</h1>
-                        <p class="slide-desc">Accelerating success with cutting-edge digital solutions</p>
+                        <span class="slide-subtitle" data-i18n="home.hero.subtitle">Empower your business</span>
+                        <h1 class="slide-title" data-i18n="home.hero.slide2.title">Excellent IT services for your success</h1>
+                        <p class="slide-desc" data-i18n="home.hero.slide2.desc">Accelerating success with cutting-edge digital solutions</p>
                         <div class="slide-buttons">
-                            <a href="contact.html" class="btn btn-primary">Get in touch</a>
-                            <a href="services.html" class="btn btn-outline">Our Services</a>
+                            <a href="contact.html" class="btn btn-primary" data-i18n="common.getInTouch">Get in touch</a>
+                            <a href="services.html" class="btn btn-outline" data-i18n="common.ourServices">Our Services</a>
                         </div>
                     </div>
                 </div>
@@ -99,12 +103,12 @@
                 <div class="slide-bg" style="background-image: url('assets/images/sliders/slider03.jpg');"></div>
                 <div class="container">
                     <div class="slide-content">
-                        <span class="slide-subtitle">Empower your business</span>
-                        <h1 class="slide-title">Advanced Technology Solutions</h1>
-                        <p class="slide-desc">Enhancing performance and growth through smart technology</p>
+                        <span class="slide-subtitle" data-i18n="home.hero.subtitle">Empower your business</span>
+                        <h1 class="slide-title" data-i18n="home.hero.slide3.title">Advanced Technology Solutions</h1>
+                        <p class="slide-desc" data-i18n="home.hero.slide3.desc">Enhancing performance and growth through smart technology</p>
                         <div class="slide-buttons">
-                            <a href="contact.html" class="btn btn-primary">Get in touch</a>
-                            <a href="services.html" class="btn btn-outline">Our Services</a>
+                            <a href="contact.html" class="btn btn-primary" data-i18n="common.getInTouch">Get in touch</a>
+                            <a href="services.html" class="btn btn-outline" data-i18n="common.ourServices">Our Services</a>
                         </div>
                     </div>
                 </div>
@@ -123,40 +127,40 @@
                 <div class="top-feature-icon">
                     <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
                 </div>
-                <h3>Technology Consulting</h3>
-                <p>Optimize your business processes with technology solutions tailored to your company's needs.</p>
+                <h3 data-i18n="home.features.f1.title">Technology Consulting</h3>
+                <p data-i18n="home.features.f1.desc">Optimize your business processes with technology solutions tailored to your company's needs.</p>
             </div>
             <!-- Card 2 -->
             <div class="top-feature-card">
                 <div class="top-feature-icon">
                     <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path></svg>
                 </div>
-                <h3>Cloud Solutions and IT Security</h3>
-                <p>Protect your data and strengthen your infrastructure with secure and scalable cloud solutions.</p>
+                <h3 data-i18n="home.features.f2.title">Cloud Solutions and IT Security</h3>
+                <p data-i18n="home.features.f2.desc">Protect your data and strengthen your infrastructure with secure and scalable cloud solutions.</p>
             </div>
             <!-- Card 3 -->
             <div class="top-feature-card">
                 <div class="top-feature-icon">
                     <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
                 </div>
-                <h3>Software Development</h3>
-                <p>We help you achieve your business goals by developing software specific to your needs.</p>
+                <h3 data-i18n="home.features.f3.title">Software Development</h3>
+                <p data-i18n="home.features.f3.desc">We help you achieve your business goals by developing software specific to your needs.</p>
             </div>
             <!-- Card 4 -->
             <div class="top-feature-card">
                 <div class="top-feature-icon">
                     <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
                 </div>
-                <h3>Business Process Solutions</h3>
-                <p>We offer modern solutions to make your business processes more efficient.</p>
+                <h3 data-i18n="home.features.f4.title">Business Process Solutions</h3>
+                <p data-i18n="home.features.f4.desc">We offer modern solutions to make your business processes more efficient.</p>
             </div>
             <!-- Card 5 -->
             <div class="top-feature-card">
                 <div class="top-feature-icon">
                     <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
                 </div>
-                <h3>Data Monitoring Security</h3>
-                <p>We offer reliable security solutions to monitor and protect your data.</p>
+                <h3 data-i18n="home.features.f5.title">Data Monitoring Security</h3>
+                <p data-i18n="home.features.f5.desc">We offer reliable security solutions to monitor and protect your data.</p>
             </div>
         </div>
     </section>
@@ -167,39 +171,39 @@
             <div class="intro-image-wrapper">
                 <img src="assets/images/decorations/homepage_intro.png" alt="Kartezya Team" class="intro-img">
                 <div class="intro-badge">
-                    <div class="intro-badge-num counter-val" data-target="15" data-suffix="+">0</div>
-                    <div class="intro-badge-txt">Year of experience</div>
+                    <div class="intro-badge-num counter-val" data-target="15" data-suffix="+">15+</div>
+                    <div class="intro-badge-txt" data-i18n="home.intro.expLabel">Years of experience</div>
                 </div>
             </div>
             <div>
-                <span class="section-subtitle">Who are we bringing?</span>
-                <h2 class="section-title">Specialized Technology to Provide IT Solutions and Services</h2>
-                <p class="section-desc" style="margin-bottom: 24px;">
-                    We produce agile software solutions in a start-up culture with a young and talented team. We undertake projects that make a difference in the fields of web systems, software architecture, content management systems, big data and software consultancy. As a team that values ​​innovation and sharing and has a high sense of responsibility, we are open to all kinds of ideas and innovations.
+                <span class="section-subtitle" data-i18n="home.intro.subtitle">Who are we?</span>
+                <h2 class="section-title" data-i18n="home.intro.title">Specialized Technology to Provide IT Solutions and Services</h2>
+                <p class="section-desc" style="margin-bottom: 24px;" data-i18n="home.intro.desc">
+                    We produce agile software solutions in a start-up culture with a young and talented team. We undertake projects that make a difference in the fields of web systems, software architecture, content management systems, big data and software consultancy. As a team that values innovation and sharing and has a high sense of responsibility, we are open to all kinds of ideas and innovations.
                 </p>
                 <ul class="intro-list">
                     <li class="intro-list-item">
                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                        Customer is our priority
+                        <span data-i18n="home.intro.item1">Customer is our priority</span>
                     </li>
                     <li class="intro-list-item">
                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                        We are an agile team
+                        <span data-i18n="home.intro.item2">We are an agile team</span>
                     </li>
                     <li class="intro-list-item">
                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                        We are in favor of communication
+                        <span data-i18n="home.intro.item3">We are in favor of communication</span>
                     </li>
                     <li class="intro-list-item">
                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                        We are researchers
+                        <span data-i18n="home.intro.item4">We are researchers</span>
                     </li>
                     <li class="intro-list-item">
                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                        We will succeed together
+                        <span data-i18n="home.intro.item5">We will succeed together</span>
                     </li>
                 </ul>
-                <div style="margin-top: 35px; padding-left: 20px; border-left: 3px solid var(--color-primary); font-style: italic; color: var(--color-text-body);">
+                <div style="margin-top: 35px; padding-left: 20px; border-left: 3px solid var(--color-primary); font-style: italic; color: var(--color-text-body);" data-i18n="home.intro.quote">
                     "We aim to be a leading software company that provides reliable and high-quality service by effectively using modern information technologies, sees customers and human resources as its most valuable asset, and has a high brand value and is constantly growing."
                 </div>
             </div>
@@ -210,8 +214,8 @@
     <section class="section-padding" style="background-color: rgba(255, 255, 255, 0.01); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
         <div class="container">
             <div class="section-header">
-                <span class="section-subtitle">Our Services</span>
-                <h2 class="section-title">We Offer a Wide Range of IT Services</h2>
+                <span class="section-subtitle" data-i18n="home.services.subtitle">Our Services</span>
+                <h2 class="section-title" data-i18n="home.services.title">We Offer a Wide Range of IT Services</h2>
             </div>
             
             <div class="services-grid">
@@ -220,10 +224,10 @@
                     <div class="service-icon-box">
                         <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
                     </div>
-                    <h3>Consulting Services</h3>
-                    <p>Consulting Services for Your Success At Kartezya Technology, we offer expert consulting services across a variety of domains, including architecture, software development, and big data. Our goal is to help you build efficient, scalable, and secure systems that meet your unique business needs. Whether you’re looking to optimize your software design, need additional developer resources, […]</p>
+                    <h3 data-i18n="services.consulting.title">Consulting Services</h3>
+                    <p data-i18n="services.consulting.excerpt">Consulting Services for Your Success At Kartezya Technology, we offer expert consulting services across a variety of domains, including architecture, software development, and big data. Our goal is to help you build efficient, scalable, and secure systems that meet your unique business needs. Whether you’re looking to optimize your software design, need additional developer resources, […]</p>
                     <a href="service-consulting.html" class="service-link">
-                        More details
+                        <span data-i18n="common.moreDetails">More details</span>
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                     </a>
                 </div>
@@ -233,10 +237,10 @@
                     <div class="service-icon-box">
                         <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
                     </div>
-                    <h3>Project Management</h3>
-                    <p>End-to-End Project Management Solutions at Kartezya Technology At Kartezya Technology, we specialize in providing comprehensive, end-to-end project management solutions that ensure the successful outcome of your projects. Whether working on-site at your location or remotely, our experienced and dedicated team guarantees that your project is delivered on time, within budget, and meets all defined objectives. […]</p>
+                    <h3 data-i18n="services.project.title">Project Management</h3>
+                    <p data-i18n="services.project.excerpt">End-to-End Project Management Solutions at Kartezya Technology At Kartezya Technology, we specialize in providing comprehensive, end-to-end project management solutions that ensure the successful outcome of your projects. Whether working on-site at your location or remotely, our experienced and dedicated team guarantees that your project is delivered on time, within budget, and meets all defined objectives. […]</p>
                     <a href="service-project.html" class="service-link">
-                        More details
+                        <span data-i18n="common.moreDetails">More details</span>
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                     </a>
                 </div>
@@ -246,10 +250,10 @@
                     <div class="service-icon-box">
                         <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path></svg>
                     </div>
-                    <h3>Infrastructure Services</h3>
-                    <p>Reliable and Scalable Infrastructure Solutions At Kartezya Technology, we understand that a solid infrastructure is the foundation of any successful project. Our team provides robust, secure, and scalable infrastructure solutions that ensure your project operates seamlessly 24/7, with optimal performance, security, and reliability. Whether you’re handling high traffic, large data volumes, or complex operations, we […]</p>
+                    <h3 data-i18n="services.infrastructure.title">Infrastructure Services</h3>
+                    <p data-i18n="services.infrastructure.excerpt">Reliable and Scalable Infrastructure Solutions At Kartezya Technology, we understand that a solid infrastructure is the foundation of any successful project. Our team provides robust, secure, and scalable infrastructure solutions that ensure your project operates seamlessly 24/7, with optimal performance, security, and reliability. Whether you’re handling high traffic, large data volumes, or complex operations, we […]</p>
                     <a href="service-infrastructure.html" class="service-link">
-                        More details
+                        <span data-i18n="common.moreDetails">More details</span>
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                     </a>
                 </div>
@@ -259,17 +263,17 @@
                     <div class="service-icon-box">
                         <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
                     </div>
-                    <h3>Digital Transformation</h3>
-                    <p>Redefine the Future of Your Business Digital transformation is more than just adopting new technologies; it’s about optimizing your business processes, enhancing customer satisfaction, and creating an innovative culture that propels your business forward. At Kartezya Technology, we provide expert solutions to help you harness the power of digitalization and fully leverage the opportunities it […]</p>
+                    <h3 data-i18n="services.digital.title">Digital Transformation</h3>
+                    <p data-i18n="services.digital.excerpt">Redefine the Future of Your Business Digital transformation is more than just adopting new technologies; it’s about optimizing your business processes, enhancing customer satisfaction, and creating an innovative culture that propels your business forward. At Kartezya Technology, we provide expert solutions to help you harness the power of digitalization and fully leverage the opportunities it […]</p>
                     <a href="service-digital.html" class="service-link">
-                        More details
+                        <span data-i18n="common.moreDetails">More details</span>
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                     </a>
                 </div>
             </div>
             
             <div style="text-align: center; margin-top: 50px;">
-                <a href="services.html" class="btn btn-outline">See All Services</a>
+                <a href="services.html" class="btn btn-outline" data-i18n="common.seeAllServices">See All Services</a>
             </div>
         </div>
     </section>
@@ -283,9 +287,9 @@
                 </div>
             </div>
             <div class="best-tech-content-col">
-                <span class="section-subtitle">technology index</span>
-                <h2 class="section-title">We Are Always The Best For Technology Solution</h2>
-                <p class="section-desc" style="margin-bottom: 30px;">
+                <span class="section-subtitle" data-i18n="home.tech.subtitle">technology index</span>
+                <h2 class="section-title" data-i18n="home.tech.title">We Are Always The Best For Technology Solution</h2>
+                <p class="section-desc" style="margin-bottom: 30px;" data-i18n="home.tech.desc">
                     With our high customer satisfaction rate, we offer a wide range of customized solutions from IT management to digital transformation. With our experienced team and state-of-the-art infrastructure, we complete your projects on time and within your budget.
                 </p>
                 
@@ -295,8 +299,8 @@
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
                         </div>
                         <div>
-                            <h4>Experience</h4>
-                            <p>We make your projects successful with our expert team.</p>
+                            <h4 data-i18n="home.tech.expTitle">Experience</h4>
+                            <p data-i18n="home.tech.expDesc">We make your projects successful with our expert team.</p>
                         </div>
                     </div>
                     <div class="best-tech-subfeature">
@@ -304,8 +308,8 @@
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
                         </div>
                         <div>
-                            <h4>Quick Support</h4>
-                            <p>We find instant solutions to your problems.</p>
+                            <h4 data-i18n="home.tech.supportTitle">Quick Support</h4>
+                            <p data-i18n="home.tech.supportDesc">We find instant solutions to your problems.</p>
                         </div>
                     </div>
                 </div>
@@ -313,7 +317,7 @@
                 <div class="skills-container" style="margin-top: 30px;">
                     <div class="skill-bar-group">
                         <div class="skill-info">
-                            <span class="skill-title">IT Management</span>
+                            <span class="skill-title" data-i18n="home.tech.skill1">IT Management</span>
                             <span class="skill-val">95%</span>
                         </div>
                         <div class="skill-track">
@@ -322,7 +326,7 @@
                     </div>
                     <div class="skill-bar-group" style="margin-top: 20px;">
                         <div class="skill-info">
-                            <span class="skill-title">Data Security</span>
+                            <span class="skill-title" data-i18n="home.tech.skill2">Data Security</span>
                             <span class="skill-val">96%</span>
                         </div>
                         <div class="skill-track">
@@ -331,7 +335,7 @@
                     </div>
                     <div class="skill-bar-group" style="margin-top: 20px;">
                         <div class="skill-info">
-                            <span class="skill-title">Technology Solution</span>
+                            <span class="skill-title" data-i18n="home.tech.skill3">Technology Solution</span>
                             <span class="skill-val">97%</span>
                         </div>
                         <div class="skill-track">
@@ -347,8 +351,8 @@
     <section class="section-padding" style="background-color: rgba(255, 255, 255, 0.01); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
         <div class="container">
             <div class="section-header">
-                <span class="section-subtitle">Working Process</span>
-                <h2 class="section-title">Get your IT solutions in 3 easy steps</h2>
+                <span class="section-subtitle" data-i18n="home.process.subtitle">Working Process</span>
+                <h2 class="section-title" data-i18n="home.process.title">Get your IT solutions in 3 easy steps</h2>
             </div>
             
             <div class="process-grid">
@@ -358,8 +362,8 @@
                     <div class="process-img-box">
                         <img src="assets/images/decorations/process-image-1.jpg" alt="Understanding Your Story">
                     </div>
-                    <h3>Understanding Your Story</h3>
-                    <p>We understand your needs by listening to your brand’s story and goals. We plan a successful business partnership with accurate analysis.</p>
+                    <h3 data-i18n="home.process.step1.title">Understanding Your Story</h3>
+                    <p data-i18n="home.process.step1.desc">We understand your needs by listening to your brand’s story and goals. We plan a successful business partnership with accurate analysis.</p>
                 </div>
 
                 <!-- Step 2 -->
@@ -368,8 +372,8 @@
                     <div class="process-img-box">
                         <img src="assets/images/decorations/process-image-2.jpg" alt="Customize Software Solutions">
                     </div>
-                    <h3>Customize Software Solutions</h3>
-                    <p>We determine your software needs and offer you customized solutions. We provide rapid developments in areas such as e-commerce and digital marketing.</p>
+                    <h3 data-i18n="home.process.step2.title">Customize Software Solutions</h3>
+                    <p data-i18n="home.process.step2.desc">We determine your software needs and offer you customized solutions. We provide rapid developments in areas such as e-commerce and digital marketing.</p>
                 </div>
 
                 <!-- Step 3 -->
@@ -378,8 +382,8 @@
                     <div class="process-img-box">
                         <img src="assets/images/decorations/process-image-3.jpg" alt="Provide Ongoing Support">
                     </div>
-                    <h3>Provide Ongoing Support</h3>
-                    <p>Our expert team helps you increase your customer interaction and maximize your sales with technical and marketing support.</p>
+                    <h3 data-i18n="home.process.step3.title">Provide Ongoing Support</h3>
+                    <p data-i18n="home.process.step3.desc">Our expert team helps you increase your customer interaction and maximize your sales with technical and marketing support.</p>
                 </div>
             </div>
         </div>
@@ -389,19 +393,19 @@
     <section class="section-padding">
         <div class="container">
             <div class="section-header">
-                <span class="section-subtitle">FREQUENTLY ASKED QUESTIONS</span>
-                <h2 class="section-title">Do you have a question you would like to ask our team?</h2>
+                <span class="section-subtitle" data-i18n="home.faq.subtitle">FREQUENTLY ASKED QUESTIONS</span>
+                <h2 class="section-title" data-i18n="home.faq.title">Do you have a question you would like to ask our team?</h2>
             </div>
             
             <div class="faq-container">
                 <!-- FAQ 1 -->
                 <div class="faq-item">
                     <button class="faq-header">
-                        <span>What exactly is software consulting?</span>
+                        <span data-i18n="home.faq.q1">What exactly is software consulting?</span>
                         <span class="faq-icon">+</span>
                     </button>
                     <div class="faq-content">
-                        <div class="faq-body">
+                        <div class="faq-body" data-i18n="home.faq.a1">
                             Software consultancy is a service that develops software solutions specific to your business’s needs, optimizes your existing systems, and creates digital transformation strategies. Our expert team guides you at every stage of your projects and offers the best technological solutions.
                         </div>
                     </div>
@@ -410,11 +414,11 @@
                 <!-- FAQ 2 -->
                 <div class="faq-item">
                     <button class="faq-header">
-                        <span>To which sectors do you provide software consultancy services?</span>
+                        <span data-i18n="home.faq.q2">To which sectors do you provide software consultancy services?</span>
                         <span class="faq-icon">+</span>
                     </button>
                     <div class="faq-content">
-                        <div class="faq-body">
+                        <div class="faq-body" data-i18n="home.faq.a2">
                             We provide software consultancy services to various sectors such as finance, healthcare, retail, education, logistics, e-commerce. We provide the customized solutions you need with the technology and methods appropriate for your sector.
                         </div>
                     </div>
@@ -423,11 +427,11 @@
                 <!-- FAQ 3 -->
                 <div class="faq-item">
                     <button class="faq-header">
-                        <span>What kind of process do you follow in software projects?</span>
+                        <span data-i18n="home.faq.q3">What kind of process do you follow in software projects?</span>
                         <span class="faq-icon">+</span>
                     </button>
                     <div class="faq-content">
-                        <div class="faq-body">
+                        <div class="faq-body" data-i18n="home.faq.a3">
                             In our projects, we first analyze your needs, then make a detailed plan. This process covers the design, development, testing and delivery stages. We also ensure that your project always runs smoothly with our post-delivery support and maintenance services.
                         </div>
                     </div>
@@ -436,11 +440,11 @@
                 <!-- FAQ 4 -->
                 <div class="faq-item">
                     <button class="faq-header">
-                        <span>How much do your software consulting services cost?</span>
+                        <span data-i18n="home.faq.q4">How much do your software consulting services cost?</span>
                         <span class="faq-icon">+</span>
                     </button>
                     <div class="faq-content">
-                        <div class="faq-body">
+                        <div class="faq-body" data-i18n="home.faq.a4">
                             Costs may vary depending on the scope, technical requirements and duration of your project. In order to provide you with the most suitable solution, we hold a free initial meeting and prepare a special offer for your project.
                         </div>
                     </div>
@@ -453,8 +457,8 @@
     <section id="projects" class="section-padding" style="background-color: rgba(255, 255, 255, 0.01); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
         <div class="container">
             <div class="section-header">
-                <span class="section-subtitle">OUR WORKS</span>
-                <h2 class="section-title">Our Latest Projects</h2>
+                <span class="section-subtitle" data-i18n="home.works.subtitle">OUR WORKS</span>
+                <h2 class="section-title" data-i18n="home.works.title">Our Latest Projects</h2>
             </div>
             
             <div class="portfolio-grid">
@@ -464,8 +468,8 @@
                         <img src="assets/images/portfolio/kspeaker.png" alt="KSpeaker - AI English Speaking Partner">
                     </div>
                     <div class="portfolio-info">
-                        <span class="portfolio-cat">Mobile App, AI</span>
-                        <h4 class="portfolio-title">KSpeaker - AI English Speaking Partner</h4>
+                        <span class="portfolio-cat" data-i18n="home.works.p1.cat">Mobile App, AI</span>
+                        <h4 class="portfolio-title" data-i18n="home.works.p1.title">KSpeaker - AI English Speaking Partner</h4>
                     </div>
                 </a>
 
@@ -475,8 +479,8 @@
                         <img src="assets/images/portfolio/hr.png" alt="Kartezya HR Management System">
                     </div>
                     <div class="portfolio-info">
-                        <span class="portfolio-cat">SaaS, Enterprise</span>
-                        <h4 class="portfolio-title">Kartezya HR - HR Management System</h4>
+                        <span class="portfolio-cat" data-i18n="home.works.p2.cat">SaaS, Enterprise</span>
+                        <h4 class="portfolio-title" data-i18n="home.works.p2.title">Kartezya HR - HR Management System</h4>
                     </div>
                 </a>
 
@@ -486,8 +490,8 @@
                         <img src="assets/images/portfolio/tailor.webp" alt="Tailoring Software Solutions">
                     </div>
                     <div class="portfolio-info">
-                        <span class="portfolio-cat">Development</span>
-                        <h4 class="portfolio-title">Tailoring Software Solutions</h4>
+                        <span class="portfolio-cat" data-i18n="home.works.p3.cat">Development</span>
+                        <h4 class="portfolio-title" data-i18n="home.works.p3.title">Tailoring Software Solutions</h4>
                     </div>
                 </div>
 
@@ -497,8 +501,8 @@
                         <img src="assets/images/portfolio/success.jpg" alt="We Are Success IT With Solution">
                     </div>
                     <div class="portfolio-info">
-                        <span class="portfolio-cat">Security</span>
-                        <h4 class="portfolio-title">We Are Success IT With Solution</h4>
+                        <span class="portfolio-cat" data-i18n="home.works.p4.cat">Security</span>
+                        <h4 class="portfolio-title" data-i18n="home.works.p4.title">We Are Success IT With Solution</h4>
                     </div>
                 </div>
 
@@ -508,8 +512,8 @@
                         <img src="assets/images/portfolio/security.jpeg" alt="Software Solution With Client">
                     </div>
                     <div class="portfolio-info">
-                        <span class="portfolio-cat">Security, Technology</span>
-                        <h4 class="portfolio-title">Software Solution With Client</h4>
+                        <span class="portfolio-cat" data-i18n="home.works.p5.cat">Security, Technology</span>
+                        <h4 class="portfolio-title" data-i18n="home.works.p5.title">Software Solution With Client</h4>
                     </div>
                 </div>
             </div>
@@ -520,20 +524,41 @@
     <section class="section-padding">
         <div class="container">
             <div class="section-header">
-                <span class="section-subtitle">WHAT CLIENTS SAY</span>
-                <h2 class="section-title font-heading">Hear What Our Global Clients Say</h2>
+                <span class="section-subtitle" data-i18n="common.whatClientsSay">WHAT CLIENTS SAY</span>
+                <h2 class="section-title font-heading" data-i18n="common.hearGlobalClients">Hear What Our Global Clients Say</h2>
             </div>
-            <div class="testimonial-box">
-                <div class="quote-icon">“</div>
-                <p class="testimonial-txt">It is being edited and will be added later!!!</p>
-                <h4 class="testimonial-author">Kartezya</h4>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="quote-icon">“</div>
+                    <p class="testimonial-txt" data-i18n="testimonials.t1.quote">“Kartezya’s software architecture and big data consultancy helped us modernize our core systems without disrupting daily operations. Their agile approach and clear communication stood out at every milestone.”</p>
+                    <div class="testimonial-meta">
+                        <h4 class="testimonial-author" data-i18n="testimonials.t1.author">IT Director</h4>
+                        <span class="testimonial-role" data-i18n="testimonials.t1.role">Banking &amp; Finance Sector</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon">“</div>
+                    <p class="testimonial-txt" data-i18n="testimonials.t2.quote">“From infrastructure design to 24/7 operational resilience, the Kartezya team delivered a scalable cloud architecture that easily handles our peak traffic loads with zero downtime.”</p>
+                    <div class="testimonial-meta">
+                        <h4 class="testimonial-author" data-i18n="testimonials.t2.author">Technology &amp; Infrastructure Lead</h4>
+                        <span class="testimonial-role" data-i18n="testimonials.t2.role">E-Commerce &amp; Retail Sector</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon">“</div>
+                    <p class="testimonial-txt" data-i18n="testimonials.t3.quote">“Working with Kartezya accelerated our digital transformation roadmap. They understood our business processes deeply and delivered tailored software solutions on time and within budget.”</p>
+                    <div class="testimonial-meta">
+                        <h4 class="testimonial-author" data-i18n="testimonials.t3.author">Digital Transformation Manager</h4>
+                        <span class="testimonial-role" data-i18n="testimonials.t3.role">Insurance &amp; Enterprise Sector</span>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- Client Logo Slider Showcase -->
     <section class="ticker-section" style="background-color: rgba(255, 255, 255, 0.01); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
-        <h3 class="ticker-title">JOIN 15+ COMPANIES THAT TRUST KARTEZYA</h3>
+        <h3 class="ticker-title" data-i18n="home.ticker.title">JOIN 15+ COMPANIES THAT TRUST KARTEZYA</h3>
         <div class="ticker-wrap">
             <div class="ticker-track">
                 <div class="ticker-item"><img src="assets/images/logos/yapikredi.png" alt="Yapı Kredi"></div>
@@ -555,10 +580,10 @@
     <!-- CTA Section -->
     <section class="cta" style="background-image: url('assets/images/sliders/slider03.jpg');">
         <div class="container">
-            <h2 class="cta-title">Kartezya is with you with its fast solutions, reliable partnership and solution-oriented approach.</h2>
+            <h2 class="cta-title" data-i18n="common.ctaTitle">Kartezya is with you with its fast solutions, reliable partnership and solution-oriented approach.</h2>
             <div class="cta-buttons">
-                <a href="contact.html" class="btn btn-primary">Get in touch</a>
-                <a href="about.html" class="btn btn-outline">Open Positions</a>
+                <a href="contact.html" class="btn btn-primary" data-i18n="common.getInTouch">Get in touch</a>
+                <a href="careers.html" class="btn btn-outline" data-i18n="common.openPositions">Open Positions</a>
             </div>
         </div>
     </section>
@@ -570,25 +595,24 @@
                 <a href="index.html" class="logo">
                     <img src="assets/images/logos/togetherBoyut2-2.svg" alt="Kartezya Logo Footer">
                 </a>
-                <p>We are a solution-oriented consultancy firm specializing in software development, big data, and content management. We deliver high-quality and sustainable solutions with a customer-focused approach.</p>
+                <p data-i18n="footer.desc">We are a solution-oriented consultancy firm specializing in software development, big data, and content management. We deliver high-quality and sustainable solutions with a customer-focused approach.</p>
                 <div class="social-links">
-                    <a href="https://linkedin.com" target="_blank" class="social-link" aria-label="LinkedIn">
+                    <a href="https://www.linkedin.com/company/kartezya/home/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
                         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
                     </a>
                 </div>
             </div>
             <div class="footer-widget">
-                <h4>Quick Links</h4>
+                <h4 data-i18n="footer.quickLinks">Quick Links</h4>
                 <ul class="footer-links">
-
-                    <li><a href="about.html">About Us</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="index.html#projects">Projects</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+                    <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+                    <li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li>
+                    <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
                 </ul>
             </div>
             <div class="footer-widget">
-                <h4>Contact</h4>
+                <h4 data-i18n="footer.contact">Contact</h4>
                 <div class="footer-contact-list">
                     <div class="footer-contact-item">
                         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
@@ -602,15 +626,16 @@
             </div>
         </div>
         <div class="container footer-bottom">
-            <p>&copy; Copyright 2025 kartezya. All rights reserved.</p>
+            <p data-i18n-html="footer.copyright">&copy; Copyright 2026 kartezya. All rights reserved.</p>
             <div>
-                <a href="#" style="margin-right: 15px;">Terms of Use</a>
-                <a href="#">Privacy Policy</a>
+                <a href="terms-of-use.html" style="margin-right: 15px;" data-i18n="footer.terms">Terms of Use</a>
+                <a href="privacy-policy.html" data-i18n="footer.privacy">Privacy Policy</a>
             </div>
         </div>
     </footer>
 
     <!-- Core Scripts -->
+    <script src="assets/js/i18n.js"></script>
     <script src="assets/js/main.js"></script>
 </body>
 </html>

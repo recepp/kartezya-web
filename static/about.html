@@ -14,7 +14,7 @@
     <link rel="icon" href="assets/images/logos/cropped-favicon-96x96-1-192x192.png" sizes="192x192">
     <link rel="apple-touch-icon" href="assets/images/logos/cropped-favicon-96x96-1-180x180.png">
 </head>
-<body>
+<body data-i18n-page="about">
 
     <!-- Header / Navigation -->
     <header class="header">
@@ -22,20 +22,25 @@
             <a href="index.html" class="logo">
                 <img src="assets/images/logos/togetherBoyut2.svg" alt="Kartezya Logo">
             </a>
-            <nav>
-                <ul class="nav-links">
-
-                    <li><a href="about.html" class="active">About Us</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="index.html#projects">Projects</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
-            </nav>
-            <button class="mobile-menu-toggle" aria-label="Open Menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+            <div class="header-right">
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="about.html" class="active" data-i18n="nav.about">About Us</a></li>
+                        <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+                        <li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li>
+                        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="lang-switcher" role="group" aria-label="Language selection" data-i18n-aria="nav.langSwitcher">
+                    <button type="button" class="lang-btn" data-lang="tr" aria-pressed="false">TR</button>
+                    <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Open Menu" data-i18n-aria="nav.openMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
         </div>
     </header>
 
@@ -46,27 +51,26 @@
             <a href="index.html" class="logo">
                 <img src="assets/images/logos/togetherBoyut2.svg" alt="Kartezya Logo">
             </a>
-            <button class="mobile-nav-close" aria-label="Close Menu">
+            <button class="mobile-nav-close" aria-label="Close Menu" data-i18n-aria="nav.closeMenu">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
             </button>
         </div>
         <ul class="mobile-nav-links">
-
-            <li><a href="about.html" class="active">About Us</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="index.html#projects">Projects</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html" class="active" data-i18n="nav.about">About Us</a></li>
+            <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+            <li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
         </ul>
     </div>
 
     <!-- Page Hero Header -->
     <section class="page-hero" style="background-image: url('assets/images/sliders/slider02.jpg');">
         <div class="container">
-            <h1 class="page-title">About Us</h1>
+            <h1 class="page-title" data-i18n="nav.about">About Us</h1>
             <div class="breadcrumbs">
-                <a href="index.html">Home</a>
+                <a href="index.html" data-i18n="nav.home">Home</a>
                 <span>&bull;</span>
-                <span>About Us</span>
+                <span data-i18n="nav.about">About Us</span>
             </div>
         </div>
     </section>
@@ -79,34 +83,34 @@
                     <img src="assets/images/decorations/about_intro.png" alt="Kartezya BT Hizmetleri" class="intro-img">
                 </div>
                 <div>
-                    <span class="section-subtitle">Who are we</span>
-                    <h2 class="section-title">Exclusive Technology to Provide IT Solutions &amp; Services</h2>
-                    <p class="section-desc" style="margin-bottom: 24px;">
-                        With a young and talented team, we produce agile software solutions in a start-up culture. We undertake projects that make a difference in the fields of web systems, software architecture, content management systems, big data and software consultancy. As a team that values ​​innovation and sharing and has a high sense of responsibility, we are open to all kinds of ideas and innovations.
+                    <span class="section-subtitle" data-i18n="about.intro.subtitle">Who are we</span>
+                    <h2 class="section-title" data-i18n="about.intro.title">Exclusive Technology to Provide IT Solutions &amp; Services</h2>
+                    <p class="section-desc" style="margin-bottom: 24px;" data-i18n="about.intro.desc">
+                        With a young and talented team, we produce agile software solutions in a start-up culture. We undertake projects that make a difference in the fields of web systems, software architecture, content management systems, big data and software consultancy. As a team that values innovation and sharing and has a high sense of responsibility, we are open to all kinds of ideas and innovations.
                     </p>
                     <ul class="intro-list" style="margin-bottom: 24px;">
                         <li class="intro-list-item">
                             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                            Customer is our priority
+                            <span data-i18n="home.intro.item1">Customer is our priority</span>
                         </li>
                         <li class="intro-list-item">
                             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                            We are an agile team
+                            <span data-i18n="home.intro.item2">We are an agile team</span>
                         </li>
                         <li class="intro-list-item">
                             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                            We are in favor of communication
+                            <span data-i18n="home.intro.item3">We are in favor of communication</span>
                         </li>
                         <li class="intro-list-item">
                             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                            We are researchers
+                            <span data-i18n="home.intro.item4">We are researchers</span>
                         </li>
                         <li class="intro-list-item">
                             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                            We will succeed together
+                            <span data-i18n="home.intro.item5">We will succeed together</span>
                         </li>
                     </ul>
-                    <div style="padding-left: 20px; border-left: 3px solid var(--color-primary); font-style: italic; color: var(--color-text-body);">
+                    <div style="padding-left: 20px; border-left: 3px solid var(--color-primary); font-style: italic; color: var(--color-text-body);" data-i18n="about.intro.quote">
                         "We aim to be a leading software company that provides reliable and high-quality service by using modern information technologies effectively, sees customers and human resources as its most valuable asset, and grows continuously with high brand value."
                     </div>
                 </div>
@@ -114,27 +118,27 @@
 
             <!-- Stats Section Header -->
             <div class="section-header" style="margin-bottom: 40px;">
-                <span class="section-subtitle">Let's Start We Are On Building Of Dream</span>
-                <h2 class="section-title">Who We bring</h2>
+                <span class="section-subtitle" data-i18n="about.stats.subtitle">Let's Start Building Your Dream Together</span>
+                <h2 class="section-title" data-i18n="about.stats.title">What We Bring</h2>
             </div>
 
             <!-- Stats Grid -->
             <div class="about-stats-grid">
                 <div class="stat-card">
-                    <div class="stat-card-num counter-val" data-target="25" data-suffix="+">0</div>
-                    <div class="stat-card-txt">Happy Clients</div>
+                    <div class="stat-card-num counter-val" data-target="25" data-suffix="+">25+</div>
+                    <div class="stat-card-txt" data-i18n="about.stats.s1">Happy Clients</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-card-num counter-val" data-target="50" data-suffix="+">0</div>
-                    <div class="stat-card-txt">Ready Projects</div>
+                    <div class="stat-card-num counter-val" data-target="50" data-suffix="+">50+</div>
+                    <div class="stat-card-txt" data-i18n="about.stats.s2">Ready Projects</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-card-num counter-val" data-target="15" data-suffix="+">0</div>
-                    <div class="stat-card-txt">Active Clients</div>
+                    <div class="stat-card-num counter-val" data-target="15" data-suffix="+">15+</div>
+                    <div class="stat-card-txt" data-i18n="about.stats.s3">Active Clients</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-card-num counter-val" data-target="80" data-suffix="+">0</div>
-                    <div class="stat-card-txt">Projects Done</div>
+                    <div class="stat-card-num counter-val" data-target="80" data-suffix="+">80+</div>
+                    <div class="stat-card-txt" data-i18n="about.stats.s4">Projects Done</div>
                 </div>
             </div>
         </div>
@@ -144,9 +148,9 @@
     <section class="section-padding" style="background-color: rgba(255, 255, 255, 0.01); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
         <div class="container">
             <div class="section-header">
-                <span class="section-subtitle">We Are Always Best For Technology Solution</span>
-                <h2 class="section-title">technology index</h2>
-                <p class="section-desc">
+                <span class="section-subtitle" data-i18n="about.values.subtitle">We Are Always Best For Technology Solution</span>
+                <h2 class="section-title" data-i18n="about.values.title">technology index</h2>
+                <p class="section-desc" data-i18n="about.values.desc">
                     We are a low-cost and result-oriented software company that understands customer needs and offers the most appropriate solutions and value propositions, works with modern technologies, and prioritizes customer satisfaction. We are a team with high technical capacity, constantly developing and solution-oriented.
                 </p>
             </div>
@@ -157,42 +161,42 @@
                     <div class="contact-info-card">
                         <div class="contact-info-icon">01</div>
                         <div class="contact-info-body">
-                            <h4>Customer Communication</h4>
-                            <p>Proactive and transparent updates regarding objectives, timelines, and budgets throughout the lifecycle.</p>
+                            <h4 data-i18n="about.process.p1.title">Customer Communication</h4>
+                            <p data-i18n="about.process.p1.desc">Proactive and transparent updates regarding objectives, timelines, and budgets throughout the lifecycle.</p>
                         </div>
                     </div>
                     <div class="contact-info-card">
                         <div class="contact-info-icon">02</div>
                         <div class="contact-info-body">
-                            <h4>IT Professional services &amp; Scheduling</h4>
-                            <p>Resource planning, mapping milestone allocations, and establishing realistic deliverables.</p>
+                            <h4 data-i18n="about.process.p2.title">IT Professional Services &amp; Scheduling</h4>
+                            <p data-i18n="about.process.p2.desc">Resource planning, mapping milestone allocations, and establishing realistic deliverables.</p>
                         </div>
                     </div>
                     <div class="contact-info-card">
                         <div class="contact-info-icon">03</div>
                         <div class="contact-info-body">
-                            <h4>Development Process</h4>
-                            <p>Employing modern tools and clean software architectures with Agile/Scrum standards.</p>
+                            <h4 data-i18n="about.process.p3.title">Development Process</h4>
+                            <p data-i18n="about.process.p3.desc">Employing modern tools and clean software architectures with Agile/Scrum standards.</p>
                         </div>
                     </div>
                     <div class="contact-info-card">
                         <div class="contact-info-icon">04</div>
                         <div class="contact-info-body">
-                            <h4>Testing, Delivery &amp; Support</h4>
-                            <p>Rigorous quality controls, zero-downtime integration, and robust SLA tech support.</p>
+                            <h4 data-i18n="about.process.p4.title">Testing, Delivery &amp; Support</h4>
+                            <p data-i18n="about.process.p4.desc">Rigorous quality controls, zero-downtime integration, and robust SLA tech support.</p>
                         </div>
                     </div>
                 </div>
 
                 <!-- Skills progress -->
                 <div class="contact-form-box" style="background: var(--color-bg-card);">
-                    <h3 style="font-size: 22px; font-weight: 700; margin-bottom: 30px;">Expertise Indicators</h3>
+                    <h3 style="font-size: 22px; font-weight: 700; margin-bottom: 30px;" data-i18n="about.skills.title">Expertise Indicators</h3>
                     
                     <div style="display: flex; flex-direction: column; gap: 24px;">
                         <!-- Skill 1 -->
                         <div class="skill-bar-wrapper">
                             <div class="skill-info">
-                                <span>IT Managment</span>
+                                <span data-i18n="about.skills.s1">IT Management</span>
                                 <span>98%</span>
                             </div>
                             <div class="skill-track">
@@ -203,7 +207,7 @@
                         <!-- Skill 2 -->
                         <div class="skill-bar-wrapper">
                             <div class="skill-info">
-                                <span>Architectural Consultancy</span>
+                                <span data-i18n="about.skills.s2">Architectural Consultancy</span>
                                 <span>96%</span>
                             </div>
                             <div class="skill-track">
@@ -214,7 +218,7 @@
                         <!-- Skill 3 -->
                         <div class="skill-bar-wrapper">
                             <div class="skill-info">
-                                <span>Mobile Apps</span>
+                                <span data-i18n="about.skills.s3">Mobile Apps</span>
                                 <span>94%</span>
                             </div>
                             <div class="skill-track">
@@ -225,7 +229,7 @@
                         <!-- Skill 4 -->
                         <div class="skill-bar-wrapper">
                             <div class="skill-info">
-                                <span>UX/UI Design</span>
+                                <span data-i18n="about.skills.s4">UX/UI Design</span>
                                 <span>98%</span>
                             </div>
                             <div class="skill-track">
@@ -236,7 +240,7 @@
                         <!-- Skill 5 -->
                         <div class="skill-bar-wrapper">
                             <div class="skill-info">
-                                <span>Big Data (Hadoop, Cassandra, Spark)</span>
+                                <span data-i18n="about.skills.s5">Big Data (Hadoop, Cassandra, Spark)</span>
                                 <span>93%</span>
                             </div>
                             <div class="skill-track">
@@ -247,7 +251,7 @@
                         <!-- Skill 6 -->
                         <div class="skill-bar-wrapper">
                             <div class="skill-info">
-                                <span>Web Technologies</span>
+                                <span data-i18n="about.skills.s6">Web Technologies</span>
                                 <span>94%</span>
                             </div>
                             <div class="skill-track">
@@ -258,7 +262,7 @@
                         <!-- Skill 7 -->
                         <div class="skill-bar-wrapper">
                             <div class="skill-info">
-                                <span>Project Managment</span>
+                                <span data-i18n="about.skills.s7">Project Management</span>
                                 <span>99%</span>
                             </div>
                             <div class="skill-track">
@@ -269,7 +273,7 @@
                         <!-- Skill 8 -->
                         <div class="skill-bar-wrapper">
                             <div class="skill-info">
-                                <span>Digital Transformation</span>
+                                <span data-i18n="about.skills.s8">Digital Transformation</span>
                                 <span>98%</span>
                             </div>
                             <div class="skill-track">
@@ -286,13 +290,34 @@
     <section class="section-padding">
         <div class="container">
             <div class="section-header">
-                <span class="section-subtitle">WHAT CLIENTS SAY</span>
-                <h2 class="section-title">Hear What Our Global Clients Say 🙂</h2>
+                <span class="section-subtitle" data-i18n="common.whatClientsSay">WHAT CLIENTS SAY</span>
+                <h2 class="section-title" data-i18n="common.hearGlobalClients">Hear What Our Global Clients Say</h2>
             </div>
-            <div class="testimonial-box">
-                <div class="quote-icon">“</div>
-                <p class="testimonial-txt">It is being edited and will be added later !!!</p>
-                <h4 class="testimonial-author">Kartezya</h4>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="quote-icon">“</div>
+                    <p class="testimonial-txt" data-i18n="testimonials.t1.quote">“Kartezya’s software architecture and big data consultancy helped us modernize our core systems without disrupting daily operations. Their agile approach and clear communication stood out at every milestone.”</p>
+                    <div class="testimonial-meta">
+                        <h4 class="testimonial-author" data-i18n="testimonials.t1.author">IT Director</h4>
+                        <span class="testimonial-role" data-i18n="testimonials.t1.role">Banking &amp; Finance Sector</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon">“</div>
+                    <p class="testimonial-txt" data-i18n="testimonials.t2.quote">“From infrastructure design to 24/7 operational resilience, the Kartezya team delivered a scalable cloud architecture that easily handles our peak traffic loads with zero downtime.”</p>
+                    <div class="testimonial-meta">
+                        <h4 class="testimonial-author" data-i18n="testimonials.t2.author">Technology &amp; Infrastructure Lead</h4>
+                        <span class="testimonial-role" data-i18n="testimonials.t2.role">E-Commerce &amp; Retail Sector</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon">“</div>
+                    <p class="testimonial-txt" data-i18n="testimonials.t3.quote">“Working with Kartezya accelerated our digital transformation roadmap. They understood our business processes deeply and delivered tailored software solutions on time and within budget.”</p>
+                    <div class="testimonial-meta">
+                        <h4 class="testimonial-author" data-i18n="testimonials.t3.author">Digital Transformation Manager</h4>
+                        <span class="testimonial-role" data-i18n="testimonials.t3.role">Insurance &amp; Enterprise Sector</span>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -300,10 +325,10 @@
     <!-- CTA Section -->
     <section class="cta" style="background-image: url('assets/images/sliders/slider03.jpg');">
         <div class="container">
-            <h2 class="cta-title">Kartezya is with you with its fast solutions, reliable partnership and solution-oriented approach.</h2>
+            <h2 class="cta-title" data-i18n="common.ctaTitle">Kartezya is with you with its fast solutions, reliable partnership and solution-oriented approach.</h2>
             <div class="cta-buttons">
-                <a href="contact.html" class="btn btn-primary">Get in touch</a>
-                <a href="about.html" class="btn btn-outline">Open Positions</a>
+                <a href="contact.html" class="btn btn-primary" data-i18n="common.getInTouch">Get in touch</a>
+                <a href="careers.html" class="btn btn-outline" data-i18n="common.openPositions">Open Positions</a>
             </div>
         </div>
     </section>
@@ -315,25 +340,24 @@
                 <a href="index.html" class="logo">
                     <img src="assets/images/logos/togetherBoyut2-2.svg" alt="Kartezya Logo Footer">
                 </a>
-                <p>We are a solution-oriented consultancy firm specializing in software development, big data, and content management. We deliver high-quality and sustainable solutions with a customer-focused approach.</p>
+                <p data-i18n="footer.desc">We are a solution-oriented consultancy firm specializing in software development, big data, and content management. We deliver high-quality and sustainable solutions with a customer-focused approach.</p>
                 <div class="social-links">
-                    <a href="https://linkedin.com" target="_blank" class="social-link" aria-label="LinkedIn">
+                    <a href="https://www.linkedin.com/company/kartezya/home/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
                         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
                     </a>
                 </div>
             </div>
             <div class="footer-widget">
-                <h4>Quick Links</h4>
+                <h4 data-i18n="footer.quickLinks">Quick Links</h4>
                 <ul class="footer-links">
-
-                    <li><a href="about.html">About Us</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="index.html#projects">Projects</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+                    <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+                    <li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li>
+                    <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
                 </ul>
             </div>
             <div class="footer-widget">
-                <h4>Contact</h4>
+                <h4 data-i18n="footer.contact">Contact</h4>
                 <div class="footer-contact-list">
                     <div class="footer-contact-item">
                         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
@@ -347,15 +371,16 @@
             </div>
         </div>
         <div class="container footer-bottom">
-            <p>&copy; Copyright 2025 kartezya. All rights reserved.</p>
+            <p data-i18n-html="footer.copyright">&copy; Copyright 2026 kartezya. All rights reserved.</p>
             <div>
-                <a href="#" style="margin-right: 15px;">Terms of Use</a>
-                <a href="#">Privacy Policy</a>
+                <a href="terms-of-use.html" style="margin-right: 15px;" data-i18n="footer.terms">Terms of Use</a>
+                <a href="privacy-policy.html" data-i18n="footer.privacy">Privacy Policy</a>
             </div>
         </div>
     </footer>
 
     <!-- Core Scripts -->
+    <script src="assets/js/i18n.js"></script>
     <script src="assets/js/main.js"></script>
 </body>
 </html>

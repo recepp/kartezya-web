@@ -14,7 +14,7 @@
     <link rel="icon" href="assets/images/logos/cropped-favicon-96x96-1-192x192.png" sizes="192x192">
     <link rel="apple-touch-icon" href="assets/images/logos/cropped-favicon-96x96-1-180x180.png">
 </head>
-<body>
+<body data-i18n-page="services">
 
     <!-- Header / Navigation -->
     <header class="header">
@@ -22,20 +22,25 @@
             <a href="index.html" class="logo">
                 <img src="assets/images/logos/togetherBoyut2.svg" alt="Kartezya Logo">
             </a>
-            <nav>
-                <ul class="nav-links">
-
-                    <li><a href="about.html">About Us</a></li>
-                    <li><a href="services.html" class="active">Services</a></li>
-                    <li><a href="index.html#projects">Projects</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
-            </nav>
-            <button class="mobile-menu-toggle" aria-label="Open Menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+            <div class="header-right">
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+                        <li><a href="services.html" class="active" data-i18n="nav.services">Services</a></li>
+                        <li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li>
+                        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="lang-switcher" role="group" aria-label="Language selection" data-i18n-aria="nav.langSwitcher">
+                    <button type="button" class="lang-btn" data-lang="tr" aria-pressed="false">TR</button>
+                    <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Open Menu" data-i18n-aria="nav.openMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
         </div>
     </header>
 
@@ -46,27 +51,26 @@
             <a href="index.html" class="logo">
                 <img src="assets/images/logos/togetherBoyut2.svg" alt="Kartezya Logo">
             </a>
-            <button class="mobile-nav-close" aria-label="Close Menu">
+            <button class="mobile-nav-close" aria-label="Close Menu" data-i18n-aria="nav.closeMenu">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
             </button>
         </div>
         <ul class="mobile-nav-links">
-
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="services.html" class="active">Services</a></li>
-            <li><a href="index.html#projects">Projects</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+            <li><a href="services.html" class="active" data-i18n="nav.services">Services</a></li>
+            <li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
         </ul>
     </div>
 
     <!-- Page Hero Header -->
     <section class="page-hero" style="background-image: url('assets/images/sliders/slider03.jpg');">
         <div class="container">
-            <h1 class="page-title">Services</h1>
+            <h1 class="page-title" data-i18n="nav.services">Services</h1>
             <div class="breadcrumbs">
-                <a href="index.html">Home</a>
+                <a href="index.html" data-i18n="nav.home">Home</a>
                 <span>&bull;</span>
-                <span>Services</span>
+                <span data-i18n="nav.services">Services</span>
             </div>
         </div>
     </section>
@@ -81,24 +85,24 @@
                     <img src="assets/images/services/digital_transformation.jpg" alt="Digital Transformation" class="intro-img" style="aspect-ratio: 4/3; object-fit: cover;">
                 </div>
                 <div>
-                    <span class="section-subtitle">Modernization</span>
-                    <h2 class="section-title">Digital Transformation</h2>
-                    <p class="section-desc" style="margin-bottom: 24px;">
+                    <span class="section-subtitle" data-i18n="servicesPage.sub1">Modernization</span>
+                    <h2 class="section-title" data-i18n="services.digital.title">Digital Transformation</h2>
+                    <p class="section-desc" style="margin-bottom: 24px;" data-i18n="services.digital.excerpt">
                         Redefine the Future of Your Business Digital transformation is more than just adopting new technologies; it’s about optimizing your business processes, enhancing customer satisfaction, and creating an innovative culture that propels your business forward. At Kartezya Technology, we provide expert solutions to help you harness the power of digitalization and fully leverage the opportunities it […]
                     </p>
-                    <a href="service-digital.html" class="btn btn-primary">More details</a>
+                    <a href="service-digital.html" class="btn btn-primary" data-i18n="common.moreDetails">More details</a>
                 </div>
             </div>
 
             <!-- Service 2: Infrastructure Services -->
             <div class="intro-grid">
                 <div style="order: 2;">
-                    <span class="section-subtitle">BT Infrastructure</span>
-                    <h2 class="section-title">Infrastructure Services</h2>
-                    <p class="section-desc" style="margin-bottom: 24px;">
+                    <span class="section-subtitle" data-i18n="servicesPage.sub2">IT Infrastructure</span>
+                    <h2 class="section-title" data-i18n="services.infrastructure.title">Infrastructure Services</h2>
+                    <p class="section-desc" style="margin-bottom: 24px;" data-i18n="services.infrastructure.excerpt">
                         Reliable and Scalable Infrastructure Solutions At Kartezya Technology, we understand that a solid infrastructure is the foundation of any successful project. Our team provides robust, secure, and scalable infrastructure solutions that ensure your project operates seamlessly 24/7, with optimal performance, security, and reliability. Whether you’re handling high traffic, large data volumes, or complex operations, we […]
                     </p>
-                    <a href="service-infrastructure.html" class="btn btn-primary">More details</a>
+                    <a href="service-infrastructure.html" class="btn btn-primary" data-i18n="common.moreDetails">More details</a>
                 </div>
                 <div class="intro-image-wrapper" style="order: 1;">
                     <img src="assets/images/services/infra.jpg" alt="Infrastructure Services" class="intro-img" style="aspect-ratio: 4/3; object-fit: cover;">
@@ -111,24 +115,24 @@
                     <img src="assets/images/services/project_management.webp" alt="Project Management" class="intro-img" style="aspect-ratio: 4/3; object-fit: cover;">
                 </div>
                 <div>
-                    <span class="section-subtitle">BT Management</span>
-                    <h2 class="section-title">Project Management</h2>
-                    <p class="section-desc" style="margin-bottom: 24px;">
+                    <span class="section-subtitle" data-i18n="servicesPage.sub3">IT Management</span>
+                    <h2 class="section-title" data-i18n="services.project.title">Project Management</h2>
+                    <p class="section-desc" style="margin-bottom: 24px;" data-i18n="services.project.excerpt">
                         End-to-End Project Management Solutions at Kartezya Technology At Kartezya Technology, we specialize in providing comprehensive, end-to-end project management solutions that ensure the successful outcome of your projects. Whether working on-site at your location or remotely, our experienced and dedicated team guarantees that your project is delivered on time, within budget, and meets all defined objectives. […]
                     </p>
-                    <a href="service-project.html" class="btn btn-primary">More details</a>
+                    <a href="service-project.html" class="btn btn-primary" data-i18n="common.moreDetails">More details</a>
                 </div>
             </div>
 
             <!-- Service 4: Consulting Services -->
             <div class="intro-grid">
                 <div style="order: 2;">
-                    <span class="section-subtitle">BT Consulting</span>
-                    <h2 class="section-title">Consulting Services</h2>
-                    <p class="section-desc" style="margin-bottom: 24px;">
+                    <span class="section-subtitle" data-i18n="servicesPage.sub4">IT Consulting</span>
+                    <h2 class="section-title" data-i18n="services.consulting.title">Consulting Services</h2>
+                    <p class="section-desc" style="margin-bottom: 24px;" data-i18n="services.consulting.excerpt">
                         Consulting Services for Your Success At Kartezya Technology, we offer expert consulting services across a variety of domains, including architecture, software development, and big data. Our goal is to help you build efficient, scalable, and secure systems that meet your unique business needs. Whether you’re looking to optimize your software design, need additional developer resources, […]
                     </p>
-                    <a href="service-consulting.html" class="btn btn-primary">More details</a>
+                    <a href="service-consulting.html" class="btn btn-primary" data-i18n="common.moreDetails">More details</a>
                 </div>
                 <div class="intro-image-wrapper" style="order: 1;">
                     <img src="assets/images/services/consulting.jpg" alt="Consulting Services" class="intro-img" style="aspect-ratio: 4/3; object-fit: cover;">
@@ -142,13 +146,34 @@
     <section class="section-padding" style="background-color: rgba(255, 255, 255, 0.01); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
         <div class="container">
             <div class="section-header">
-                <span class="section-subtitle">WHAT CLIENTS SAY</span>
-                <h2 class="section-title">Hear What Our Global Clients Say</h2>
+                <span class="section-subtitle" data-i18n="common.whatClientsSay">WHAT CLIENTS SAY</span>
+                <h2 class="section-title" data-i18n="common.hearGlobalClients">Hear What Our Global Clients Say</h2>
             </div>
-            <div class="testimonial-box">
-                <div class="quote-icon">“</div>
-                <p class="testimonial-txt">It is being edited and will be added later !!!</p>
-                <h4 class="testimonial-author">Kartezya</h4>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="quote-icon">“</div>
+                    <p class="testimonial-txt" data-i18n="testimonials.t1.quote">“Kartezya’s software architecture and big data consultancy helped us modernize our core systems without disrupting daily operations. Their agile approach and clear communication stood out at every milestone.”</p>
+                    <div class="testimonial-meta">
+                        <h4 class="testimonial-author" data-i18n="testimonials.t1.author">IT Director</h4>
+                        <span class="testimonial-role" data-i18n="testimonials.t1.role">Banking &amp; Finance Sector</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon">“</div>
+                    <p class="testimonial-txt" data-i18n="testimonials.t2.quote">“From infrastructure design to 24/7 operational resilience, the Kartezya team delivered a scalable cloud architecture that easily handles our peak traffic loads with zero downtime.”</p>
+                    <div class="testimonial-meta">
+                        <h4 class="testimonial-author" data-i18n="testimonials.t2.author">Technology &amp; Infrastructure Lead</h4>
+                        <span class="testimonial-role" data-i18n="testimonials.t2.role">E-Commerce &amp; Retail Sector</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon">“</div>
+                    <p class="testimonial-txt" data-i18n="testimonials.t3.quote">“Working with Kartezya accelerated our digital transformation roadmap. They understood our business processes deeply and delivered tailored software solutions on time and within budget.”</p>
+                    <div class="testimonial-meta">
+                        <h4 class="testimonial-author" data-i18n="testimonials.t3.author">Digital Transformation Manager</h4>
+                        <span class="testimonial-role" data-i18n="testimonials.t3.role">Insurance &amp; Enterprise Sector</span>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -156,10 +181,10 @@
     <!-- CTA Section -->
     <section class="cta" style="background-image: url('assets/images/sliders/slider03.jpg');">
         <div class="container">
-            <h2 class="cta-title">Kartezya is with you with its fast solutions, reliable partnership and solution-oriented approach.</h2>
+            <h2 class="cta-title" data-i18n="common.ctaTitle">Kartezya is with you with its fast solutions, reliable partnership and solution-oriented approach.</h2>
             <div class="cta-buttons">
-                <a href="contact.html" class="btn btn-primary">Get in touch</a>
-                <a href="about.html" class="btn btn-outline">Open Positions</a>
+                <a href="contact.html" class="btn btn-primary" data-i18n="common.getInTouch">Get in touch</a>
+                <a href="careers.html" class="btn btn-outline" data-i18n="common.openPositions">Open Positions</a>
             </div>
         </div>
     </section>
@@ -171,25 +196,24 @@
                 <a href="index.html" class="logo">
                     <img src="assets/images/logos/togetherBoyut2-2.svg" alt="Kartezya Logo Footer">
                 </a>
-                <p>We are a solution-oriented consultancy firm specializing in software development, big data, and content management. We deliver high-quality and sustainable solutions with a customer-focused approach.</p>
+                <p data-i18n="footer.desc">We are a solution-oriented consultancy firm specializing in software development, big data, and content management. We deliver high-quality and sustainable solutions with a customer-focused approach.</p>
                 <div class="social-links">
-                    <a href="https://linkedin.com" target="_blank" class="social-link" aria-label="LinkedIn">
+                    <a href="https://www.linkedin.com/company/kartezya/home/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
                         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
                     </a>
                 </div>
             </div>
             <div class="footer-widget">
-                <h4>Quick Links</h4>
+                <h4 data-i18n="footer.quickLinks">Quick Links</h4>
                 <ul class="footer-links">
-
-                    <li><a href="about.html">About Us</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="index.html#projects">Projects</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+                    <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+                    <li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li>
+                    <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
                 </ul>
             </div>
             <div class="footer-widget">
-                <h4>Contact</h4>
+                <h4 data-i18n="footer.contact">Contact</h4>
                 <div class="footer-contact-list">
                     <div class="footer-contact-item">
                         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
@@ -203,15 +227,16 @@
             </div>
         </div>
         <div class="container footer-bottom">
-            <p>&copy; Copyright 2025 kartezya. All rights reserved.</p>
+            <p data-i18n-html="footer.copyright">&copy; Copyright 2026 kartezya. All rights reserved.</p>
             <div>
-                <a href="#" style="margin-right: 15px;">Terms of Use</a>
-                <a href="#">Privacy Policy</a>
+                <a href="terms-of-use.html" style="margin-right: 15px;" data-i18n="footer.terms">Terms of Use</a>
+                <a href="privacy-policy.html" data-i18n="footer.privacy">Privacy Policy</a>
             </div>
         </div>
     </footer>
 
     <!-- Core Scripts -->
+    <script src="assets/js/i18n.js"></script>
     <script src="assets/js/main.js"></script>
 </body>
 </html>

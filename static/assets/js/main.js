@@ -174,35 +174,45 @@ document.addEventListener('DOMContentLoaded', () => {
     if (statsNums.length > 0) {
         const animateCounter = (el) => {
             const target = parseInt(el.getAttribute('data-target'), 10);
-            const duration = 2000; // Animation duration in ms
-            const stepTime = 30; // Time interval in ms
-            const totalSteps = duration / stepTime;
-            const increment = target / totalSteps;
-            let current = 0;
-            let step = 0;
+            const suffix = el.getAttribute('data-suffix') || '';
+            if (isNaN(target)) return;
 
-            const timer = setInterval(() => {
-                current += increment;
-                step++;
-                if (step >= totalSteps) {
-                    el.textContent = target + (el.getAttribute('data-suffix') || '');
-                    clearInterval(timer);
+            const duration = 1200;
+            const startTime = performance.now();
+
+            const tick = (now) => {
+                const progress = Math.min((now - startTime) / duration, 1);
+                const eased = 1 - Math.pow(1 - progress, 3);
+                const value = Math.max(1, Math.round(eased * target));
+                el.textContent = value + suffix;
+                if (progress < 1) {
+                    requestAnimationFrame(tick);
                 } else {
-                    el.textContent = Math.floor(current) + (el.getAttribute('data-suffix') || '');
+                    el.textContent = target + suffix;
                 }
-            }, stepTime);
+            };
+
+            requestAnimationFrame(tick);
         };
 
-        const counterObserver = new IntersectionObserver((entries, observer) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    animateCounter(entry.target);
-                    observer.unobserve(entry.target); // Animate only once
-                }
-            });
-        }, { threshold: 0.5 });
+        if ('IntersectionObserver' in window) {
+            const counterObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        animateCounter(entry.target);
+                        observer.unobserve(entry.target); // Animate only once
+                    }
+                });
+            }, { threshold: 0.1 });
 
-        statsNums.forEach(num => counterObserver.observe(num));
+            statsNums.forEach(num => counterObserver.observe(num));
+        } else {
+            statsNums.forEach(num => {
+                const target = num.getAttribute('data-target') || '';
+                const suffix = num.getAttribute('data-suffix') || '';
+                num.textContent = target + suffix;
+            });
+        }
     }
 
     // ----------------------------------------------------------------------
@@ -245,25 +255,26 @@ document.addEventListener('DOMContentLoaded', () => {
             const email = document.getElementById('email').value.trim();
             const message = document.getElementById('message').value.trim();
             
+            const t = (key, fallback) => (window.KartezyaI18n ? window.KartezyaI18n.t(key) : fallback);
+
             // Simple validation
             if (!firstName || !lastName || !phone || !email || !message) {
                 formStatus.className = 'form-status error';
-                formStatus.textContent = 'Please fill in all required fields.';
+                formStatus.textContent = t('contact.form.errorRequired', 'Please fill in all required fields.');
                 return;
             }
 
             // Simulate sending API request
             const submitBtn = contactForm.querySelector('button[type="submit"]');
-            const originalText = submitBtn.textContent;
-            submitBtn.textContent = 'Sending...';
+            submitBtn.textContent = t('contact.form.sending', 'Sending...');
             submitBtn.disabled = true;
 
             setTimeout(() => {
-                submitBtn.textContent = originalText;
+                submitBtn.textContent = t('contact.form.submit', 'Submit');
                 submitBtn.disabled = false;
                 
                 formStatus.className = 'form-status success';
-                formStatus.textContent = 'Your message has been sent successfully! We will get in touch with you shortly.';
+                formStatus.textContent = t('contact.form.success', 'Your message has been sent successfully! We will get in touch with you shortly.');
                 
                 contactForm.reset();
             }, 1500);
