@@ -10,6 +10,7 @@ import (
 	"net/http"
 	"os"
 	"os/signal"
+	"path/filepath"
 	"runtime"
 	"strings"
 	"sync"
@@ -140,14 +141,14 @@ func main() {
 	port := os.Getenv("PORT")
 	if port == "" {
 		port = serverPort
-	} else {
+	} else if !strings.HasPrefix(port, ":") {
 		port = ":" + port
 	}
 
 	mux := http.NewServeMux()
 
-	// --- Statik dosya sunucusu (güvenlik ve önbellek başlıklarıyla) ---
-	fs := http.FileServer(http.Dir("./static"))
+	// --- Statik dosya sunucusu (güvenlik, önbellek ve dizin listeleme korumasıyla) ---
+	fs := http.FileServer(noDirListingFS{http.Dir("./static")})
 	mux.Handle("/", withCacheHeaders(fs))
 
 	// --- API: iletişim formu ---
@@ -200,6 +201,32 @@ func withSecurityHeaders(next http.Handler) http.Handler {
 	})
 }
 
+type noDirListingFS struct {
+	fs http.FileSystem
+}
+
+func (n noDirListingFS) Open(name string) (http.File, error) {
+	f, err := n.fs.Open(name)
+	if err != nil {
+		return nil, err
+	}
+	stat, err := f.Stat()
+	if err != nil {
+		f.Close()
+		return nil, err
+	}
+	if stat.IsDir() {
+		indexPath := filepath.ToSlash(filepath.Join(name, "index.html"))
+		if indexFile, err := n.fs.Open(indexPath); err != nil {
+			f.Close()
+			return nil, os.ErrNotExist
+		} else {
+			indexFile.Close()
+		}
+	}
+	return f, nil
+}
+
 func withCacheHeaders(next http.Handler) http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		if strings.HasPrefix(r.URL.Path, "/assets/") {
@@ -244,6 +271,13 @@ func handleContact(w http.ResponseWriter, r *http.Request) {
 		io.WriteString(w, `{"status":"success","message":"Mesaj başarıyla gönderildi"}`)
 		return
 	}
+
+	req.FirstName = strings.TrimSpace(req.FirstName)
+	req.LastName = strings.TrimSpace(req.LastName)
+	req.Phone = strings.TrimSpace(req.Phone)
+	req.Email = strings.TrimSpace(req.Email)
+	req.Topic = strings.TrimSpace(req.Topic)
+	req.Message = strings.TrimSpace(req.Message)
 
 	if req.FirstName == "" || req.LastName == "" ||
 		req.Phone == "" || req.Email == "" || req.Message == "" {

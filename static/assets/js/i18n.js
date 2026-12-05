@@ -47,7 +47,6 @@
             'nav.closeMenu': 'Close Menu',
             'nav.langSwitcher': 'Language selection',
 
-            'common.getInTouch': 'Get in touch',
             'common.freeConsultation': 'Book a Free Consultation',
             'common.ourServices': 'Our Services',
             'common.moreDetails': 'More details',
@@ -74,7 +73,7 @@
             'footer.desc': 'We are a solution-oriented consultancy firm specializing in software development, big data, and content management. We deliver high-quality and sustainable solutions with a customer-focused approach.',
             'footer.quickLinks': 'Quick Links',
             'footer.contact': 'Contact',
-            'footer.copyright': '&copy; Copyright 2026 kartezya. All rights reserved.',
+            'footer.copyright': '&copy; Copyright 2026 Kartezya. All rights reserved.',
             'footer.terms': 'Terms of Use',
             'footer.privacy': 'Privacy Policy',
 
@@ -90,12 +89,6 @@
             'home.hero.slide3.desc': 'From our AI-powered English speaking partner KSpeaker to our cloud HRMS platform Kartezya HR, we build proprietary products engineered for real-world impact.',
             'home.hero.slide3.ctaPrimary': 'Explore Products',
             'home.hero.slide3.ctaSecondary': 'Request a Demo',
-
-            // Index - Top Features (Aligned with 4 Core Services)
-            'home.features.f1.desc': 'Software architecture, custom development teams, and big data (Hadoop, Spark, Kafka) consulting.',
-            'home.features.f2.desc': 'End-to-end IT project planning, Agile/Scrum & hybrid delivery on time and on budget.',
-            'home.features.f3.desc': '24/7 high-availability cloud, data center, network security, and disaster recovery.',
-            'home.features.f4.desc': 'Business process automation, cloud modernization, cybersecurity, and data analytics.',
 
             // Index - Intro
             'home.intro.expLabel': 'Years of experience',
@@ -192,8 +185,8 @@
             'about.stats.s2': 'Ready Projects',
             'about.stats.s3': 'Active Clients',
             'about.stats.s4': 'Projects Done',
-            'about.values.subtitle': 'We Are Always Best For Technology Solution',
-            'about.values.title': 'technology index',
+            'about.values.subtitle': 'technology index',
+            'about.values.title': 'We Are Always The Best For Technology Solution',
             'about.values.desc': 'We are a low-cost and result-oriented software company that understands customer needs and offers the most appropriate solutions and value propositions, works with modern technologies, and prioritizes customer satisfaction. We are a team with high technical capacity, constantly developing and solution-oriented.',
             'about.process.p1.title': 'Customer Communication',
             'about.process.p1.desc': 'Proactive and transparent updates regarding objectives, timelines, and budgets throughout the lifecycle.',
@@ -378,7 +371,7 @@
             'phr.demo.h3': 'Request a Demo',
             'phr.demo.p': 'Interested in implementing the Kartezya HR Management System for your organization? Contact us today to schedule a live demo. Our consultants will evaluate your requirements and customize KHR to fit your organizational size and goals.',
             'phr.sidebar.kspeaker': 'KSpeaker App',
-            'phr.sidebar.otherProjects': 'Other Projects',
+            'phr.sidebar.otherProjects': 'All Products',
             'phr.info.title': 'System Info',
             'phr.info.platformLabel': 'Platform:',
             'phr.info.platformVal': 'Cloud SaaS / Web',
@@ -440,7 +433,7 @@
             'privacy.h2': 'Personal Data Protection & Privacy Policy',
             'privacy.intro': 'At Kartezya Technology ("Kartezya"), we attach great importance to the privacy and security of the personal data of our website visitors, customers, and business partners. This Privacy Policy and Clarification Text has been prepared in accordance with Law No. 6698 on the Protection of Personal Data ("KVKK") and applicable legislation.',
             'privacy.s1.h3': '1. Data Controller',
-            'privacy.s1.p': 'Pursuant to KVKK, your personal data is processed by Kartezya Technology as the Data Controller. Address: FSM Mahallesi Poligon Sok. Buyaka İş Kulesi Kule: 3 Daire: 1-2-3-4 Ümraniye / Istanbul, Turkey. E-mail: info@kartezya.com.',
+            'privacy.s1.p': 'Pursuant to KVKK, your personal data is processed by Kartezya Technology as the Data Controller. Address: Buyaka, Fatih Sultan Mehmet, İstanbul 34771. E-mail: info@kartezya.com.',
             'privacy.s2.h3': '2. Personal Data Collected and Method of Collection',
             'privacy.s2.p': 'When you visit our website or contact us through our contact form, we may collect the following personal data electronically:',
             'privacy.s2.li1': '<strong>Identity & Contact Information:</strong> First name, last name, e-mail address, and phone number submitted voluntarily via the contact form.',
@@ -543,7 +536,6 @@
             'nav.closeMenu': 'Menüyü Kapat',
             'nav.langSwitcher': 'Dil seçimi',
 
-            'common.getInTouch': 'İletişime Geçin',
             'common.freeConsultation': 'Ücretsiz Ön Görüşme Planla',
             'common.ourServices': 'Hizmetlerimiz',
             'common.moreDetails': 'Detaylı Bilgi',
@@ -570,7 +562,7 @@
             'footer.desc': 'Yazılım geliştirme, büyük veri ve içerik yönetimi alanlarında uzmanlaşmış, çözüm odaklı bir danışmanlık firmasıyız. Müşteri odaklı yaklaşımımızla yüksek kaliteli ve sürdürülebilir çözümler sunuyoruz.',
             'footer.quickLinks': 'Hızlı Bağlantılar',
             'footer.contact': 'İletişim',
-            'footer.copyright': '&copy; Telif Hakkı 2026 kartezya. Tüm hakları saklıdır.',
+            'footer.copyright': '&copy; Telif Hakkı 2026 Kartezya. Tüm hakları saklıdır.',
             'footer.terms': 'Kullanım Koşulları',
             'footer.privacy': 'Gizlilik Politikası',
 
@@ -586,12 +578,6 @@
             'home.hero.slide3.desc': 'Yapay zeka destekli dil öğrenme uygulaması KSpeaker ve bulut tabanlı kurumsal İK platformu Kartezya HR ile kendi teknoloji ürünlerimizi üretiyoruz.',
             'home.hero.slide3.ctaPrimary': 'Ürünlerimizi İnceleyin',
             'home.hero.slide3.ctaSecondary': 'Demo Talep Edin',
-
-            // Index - Top Features (4 Ana Hizmetle Birebir Uyumlu)
-            'home.features.f1.desc': 'Yazılım mimarisi, uzman geliştirici kaynağı ve büyük veri (Hadoop, Spark, Kafka) danışmanlığı.',
-            'home.features.f2.desc': 'Agile/Scrum ve hibrit metodolojilerle zamanında ve bütçeye uygun uçtan uca BT proje teslimatı.',
-            'home.features.f3.desc': '7/24 yüksek erişilebilirlikli bulut, veri merkezi, ağ güvenliği ve felaket kurtarma altyapıları.',
-            'home.features.f4.desc': 'İş süreçleri otomasyonu, bulut modernizasyonu, siber güvenlik ve veri analitiği çözümleri.',
 
             // Index - Intro
             'home.intro.expLabel': 'Yıllık deneyim',
@@ -688,8 +674,8 @@
             'about.stats.s2': 'Hazır Proje',
             'about.stats.s3': 'Aktif Müşteri',
             'about.stats.s4': 'Tamamlanan Proje',
-            'about.values.subtitle': 'Teknoloji Çözümlerinde Her Zaman En İyisi',
-            'about.values.title': 'teknoloji endeksi',
+            'about.values.subtitle': 'teknoloji endeksi',
+            'about.values.title': 'Teknoloji Çözümlerinde Her Zaman En İyisiyiz',
             'about.values.desc': 'Müşteri ihtiyaçlarını anlayan, en uygun çözüm ve değer önerilerini sunan, modern teknolojilerle çalışan ve müşteri memnuniyetini ön planda tutan maliyet etkin ve sonuç odaklı bir yazılım şirketiyiz. Yüksek teknik kapasiteye sahip, sürekli gelişen ve çözüm odaklı bir ekibiz.',
             'about.process.p1.title': 'Müşteri İletişimi',
             'about.process.p1.desc': 'Proje yaşam döngüsü boyunca hedefler, zaman çizelgesi ve bütçe konusunda proaktif ve şeffaf bilgilendirme.',
@@ -874,7 +860,7 @@
             'phr.demo.h3': 'Demo Talep Edin',
             'phr.demo.p': 'Kartezya HR İK Yönetim Sistemi’ni kurumunuzda kullanmak ister misiniz? Canlı bir demo planlamak için bugün bizimle iletişime geçin. Danışmanlarımız gereksinimlerinizi değerlendirecek ve KHR’yi kurumunuzun ölçeğine ve hedeflerine göre özelleştirecektir.',
             'phr.sidebar.kspeaker': 'KSpeaker Uygulaması',
-            'phr.sidebar.otherProjects': 'Diğer Projeler',
+            'phr.sidebar.otherProjects': 'Tüm Ürünler',
             'phr.info.title': 'Sistem Bilgileri',
             'phr.info.platformLabel': 'Platform:',
             'phr.info.platformVal': 'Bulut SaaS / Web',
@@ -936,7 +922,7 @@
             'privacy.h2': 'Kişisel Verilerin Korunması ve Gizlilik Politikası',
             'privacy.intro': 'Kartezya Teknoloji ("Kartezya") olarak web sitemizi ziyaret eden kullanıcılarımızın, müşterilerimizin ve iş ortaklarımızın kişisel verilerinin gizliliğine ve güvenliğine büyük önem veriyoruz. İşbu Gizlilik Politikası ve Aydınlatma Metni, 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") ve ilgili mevzuat uyarınca hazırlanmıştır.',
             'privacy.s1.h3': '1. Veri Sorumlusu',
-            'privacy.s1.p': 'KVKK uyarınca kişisel verileriniz, Veri Sorumlusu sıfatıyla Kartezya Teknoloji tarafından işlenmektedir. Adres: FSM Mahallesi Poligon Sok. Buyaka İş Kulesi Kule: 3 Daire: 1-2-3-4 Ümraniye / İstanbul. E-posta: info@kartezya.com.',
+            'privacy.s1.p': 'KVKK uyarınca kişisel verileriniz, Veri Sorumlusu sıfatıyla Kartezya Teknoloji tarafından işlenmektedir. Adres: Buyaka, Fatih Sultan Mehmet, İstanbul 34771. E-posta: info@kartezya.com.',
             'privacy.s2.h3': '2. Toplanan Kişisel Veriler ve Toplama Yöntemi',
             'privacy.s2.p': 'Web sitemizi ziyaret ettiğinizde veya iletişim formu aracılığıyla bize ulaştığınızda aşağıdaki kişisel veriler elektronik ortamda toplanabilmektedir:',
             'privacy.s2.li1': '<strong>Kimlik ve İletişim Bilgileri:</strong> İletişim formu aracılığıyla kendi rızanızla paylaştığınız ad, soyad, e-posta adresi ve telefon numarası.',

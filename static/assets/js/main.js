@@ -9,6 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // ----------------------------------------------------------------------
     const header = document.querySelector('.header');
     const checkScroll = () => {
+        if (!header) return;
         if (window.scrollY > 50) {
             header.classList.add('scrolled');
         } else {
@@ -42,6 +43,11 @@ document.addEventListener('DOMContentLoaded', () => {
     if (menuToggle) menuToggle.addEventListener('click', openMenu);
     if (mobileNavClose) mobileNavClose.addEventListener('click', closeMenu);
     if (overlay) overlay.addEventListener('click', closeMenu);
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && mobileNav && mobileNav.classList.contains('open')) {
+            closeMenu();
+        }
+    });
     
     mobileLinks.forEach(link => {
         link.addEventListener('click', closeMenu);
@@ -62,8 +68,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Generate dots dynamically
         slides.forEach((_, idx) => {
-            const dot = document.createElement('div');
+            const dot = document.createElement('button');
+            dot.type = 'button';
             dot.classList.add('slider-dot');
+            dot.setAttribute('aria-label', 'Slide ' + (idx + 1));
             if (idx === 0) dot.classList.add('active');
             dot.addEventListener('click', () => goToSlide(idx));
             if (dotsContainer) dotsContainer.appendChild(dot);
@@ -148,6 +156,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // ----------------------------------------------------------------------
     const faqHeaders = document.querySelectorAll('.faq-header');
     faqHeaders.forEach(header => {
+        header.setAttribute('aria-expanded', 'false');
         header.addEventListener('click', () => {
             const item = header.parentElement;
             const content = header.nextElementSibling;
@@ -156,11 +165,14 @@ document.addEventListener('DOMContentLoaded', () => {
             // Close other items
             document.querySelectorAll('.faq-item').forEach(otherItem => {
                 otherItem.classList.remove('active');
+                const otherHeader = otherItem.querySelector('.faq-header');
+                if (otherHeader) otherHeader.setAttribute('aria-expanded', 'false');
                 otherItem.querySelector('.faq-content').style.maxHeight = null;
             });
 
             if (!isActive) {
                 item.classList.add('active');
+                header.setAttribute('aria-expanded', 'true');
                 content.style.maxHeight = content.scrollHeight + 'px';
             }
         });

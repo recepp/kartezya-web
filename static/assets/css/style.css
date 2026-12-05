@@ -503,6 +503,19 @@ button {
     align-items: center;
 }
 
+.intro-grid.service-row-reverse {
+    grid-template-columns: 0.9fr 1.1fr;
+}
+
+.legal-content-card {
+    max-width: 920px;
+    margin: 0 auto;
+    background: var(--color-gradient-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius-lg);
+    padding: 48px;
+}
+
 .intro-image-wrapper {
     position: relative;
     border-radius: var(--border-radius-lg);
@@ -1331,6 +1344,22 @@ button {
     font-size: 14px;
 }
 
+.contact-info-body a:hover,
+.footer-contact-item a:hover {
+    color: #FFFFFF;
+}
+
+.widget-contact-email {
+    display: inline-block;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.widget-contact-email:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
 .contact-form-box {
     background: var(--color-gradient-card);
     border: 1px solid var(--color-border);
@@ -1999,9 +2028,16 @@ textarea.form-control {
     .ticker-item img {
         height: 145px;
     }
-    .intro-grid {
+    .intro-grid,
+    .intro-grid.service-row-reverse {
         grid-template-columns: 1fr;
         gap: 40px;
+    }
+    .intro-grid.service-row-reverse .intro-image-wrapper {
+        order: -1;
+    }
+    .careers-perks-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
     .process-grid {
         grid-template-columns: 1fr;
@@ -2120,5 +2156,11 @@ textarea.form-control {
     }
     .governance-grid {
         grid-template-columns: 1fr;
+    }
+    .contact-form-box {
+        padding: 32px 20px;
+    }
+    .legal-content-card {
+        padding: 28px 20px;
     }
 }
