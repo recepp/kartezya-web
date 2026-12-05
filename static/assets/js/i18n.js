@@ -250,6 +250,8 @@
             'contact.form.submit': 'Submit',
             'contact.form.sending': 'Sending...',
             'contact.form.errorRequired': 'Please fill in all required fields.',
+            'contact.form.errorServer': 'Could not send your message right now. Please try again or email info@kartezya.com.',
+            'contact.form.errorRateLimit': 'Too many requests. Please wait a few minutes and try again.',
             'contact.form.success': 'Your message has been sent successfully! We will get in touch with you shortly.',
 
             // Service Consulting Page
@@ -744,6 +746,8 @@
             'contact.form.submit': 'Gönder',
             'contact.form.sending': 'Gönderiliyor...',
             'contact.form.errorRequired': 'Lütfen tüm zorunlu alanları doldurun.',
+            'contact.form.errorServer': 'Mesajınız şu anda gönderilemedi. Lütfen tekrar deneyin veya info@kartezya.com adresine e-posta gönderin.',
+            'contact.form.errorRateLimit': 'Çok fazla istek gönderildi. Lütfen birkaç dakika bekleyip tekrar deneyin.',
             'contact.form.success': 'Mesajınız başarıyla gönderildi! En kısa sürede sizinle iletişime geçeceğiz.',
 
             // Service Consulting Page

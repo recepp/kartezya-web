@@ -235,13 +235,13 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // ----------------------------------------------------------------------
-    // 8. Contact Form Handling & Simulation
+    // 8. Contact Form Handling (Go Backend /api/contact)
     // ----------------------------------------------------------------------
     const contactForm = document.getElementById('contactForm');
     const formStatus = document.getElementById('formStatus');
 
     if (contactForm) {
-        contactForm.addEventListener('submit', (e) => {
+        contactForm.addEventListener('submit', async (e) => {
             e.preventDefault();
             
             // Clear status
@@ -253,6 +253,10 @@ document.addEventListener('DOMContentLoaded', () => {
             const lastName = document.getElementById('last-name').value.trim();
             const phone = document.getElementById('phone').value.trim();
             const email = document.getElementById('email').value.trim();
+            const topicEl = document.getElementById('topic');
+            const topic = topicEl ? topicEl.options[topicEl.selectedIndex].textContent.trim() : '';
+            const websiteEl = document.getElementById('website');
+            const website = websiteEl ? websiteEl.value.trim() : '';
             const message = document.getElementById('message').value.trim();
             
             const t = (key, fallback) => (window.KartezyaI18n ? window.KartezyaI18n.t(key) : fallback);
@@ -264,20 +268,37 @@ document.addEventListener('DOMContentLoaded', () => {
                 return;
             }
 
-            // Simulate sending API request
             const submitBtn = contactForm.querySelector('button[type="submit"]');
             submitBtn.textContent = t('contact.form.sending', 'Sending...');
             submitBtn.disabled = true;
 
-            setTimeout(() => {
-                submitBtn.textContent = t('contact.form.submit', 'Submit');
-                submitBtn.disabled = false;
-                
+            try {
+                const resp = await fetch('/api/contact', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ firstName, lastName, phone, email, topic, message, website })
+                });
+
+                if (resp.status === 429) {
+                    formStatus.className = 'form-status error';
+                    formStatus.textContent = t('contact.form.errorRateLimit', 'Too many requests. Please wait a few minutes and try again.');
+                    return;
+                }
+
+                if (!resp.ok) {
+                    throw new Error('HTTP ' + resp.status);
+                }
+
                 formStatus.className = 'form-status success';
                 formStatus.textContent = t('contact.form.success', 'Your message has been sent successfully! We will get in touch with you shortly.');
-                
                 contactForm.reset();
-            }, 1500);
+            } catch (err) {
+                formStatus.className = 'form-status error';
+                formStatus.textContent = t('contact.form.errorServer', 'Could not send your message right now. Please try again or email info@kartezya.com.');
+            } finally {
+                submitBtn.textContent = t('contact.form.submit', 'Submit');
+                submitBtn.disabled = false;
+            }
         });
     }
 });
