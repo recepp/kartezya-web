@@ -3,7 +3,7 @@
    ========================================================================== */
 
 /* --- Fonts Import --- */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&family=Manrope:wght@300;400;500;600;700;800&display=swap');
 
 /* --- Custom Properties (Variables) --- */
 :root {
@@ -2383,4 +2383,65 @@ textarea.form-control {
     .legal-content-card {
         padding: 28px 20px;
     }
+}
+
+/* ==========================================================================
+   Arabic / RTL Support
+   ========================================================================== */
+html[dir="rtl"] {
+    --font-heading: 'Cairo', 'Manrope', sans-serif;
+    --font-body: 'Cairo', 'Inter', sans-serif;
+}
+
+html[dir="rtl"] body {
+    letter-spacing: 0;
+}
+
+html[dir="rtl"] .slide-subtitle,
+html[dir="rtl"] .section-subtitle,
+html[dir="rtl"] .ticker-title,
+html[dir="rtl"] .portfolio-badge,
+html[dir="rtl"] .governance-pill,
+html[dir="rtl"] .team-badge {
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+html[dir="rtl"] .lang-switcher {
+    direction: ltr;
+}
+
+html[dir="rtl"] .ticker-wrap {
+    direction: ltr;
+}
+
+html[dir="rtl"] .faq-header {
+    text-align: right;
+}
+
+html[dir="rtl"] .faq-header span {
+    padding-right: 0;
+    padding-left: 20px;
+}
+
+html[dir="rtl"] .service-link svg,
+html[dir="rtl"] .portfolio-cta svg {
+    transform: scaleX(-1);
+}
+
+html[dir="rtl"] .service-card:hover .service-link svg,
+html[dir="rtl"] .portfolio-card:hover .portfolio-cta svg {
+    transform: translateX(-4px) scaleX(-1);
+}
+
+html[dir="rtl"] .mobile-nav {
+    right: auto;
+    left: -100%;
+    border-left: none;
+    border-right: 1px solid var(--color-border);
+}
+
+html[dir="rtl"] .mobile-nav.open {
+    right: auto;
+    left: 0;
 }
